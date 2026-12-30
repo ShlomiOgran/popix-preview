@@ -1,0 +1,92 @@
+{
+  "base": {
+    "perPerson": 85,
+    "morningPerPerson": 69,
+    "minPeople": 4,
+    "durationMinutes": 50
+  },
+  "showGroupDiscounts": false,
+  "club": {
+    "benefit": "משחק שני ב-50% לנרשמים עד 31.1",
+    "end": "2027-01-31T23:59"
+  },
+  "tiers": [
+    {
+      "from": 8,
+      "perPerson": 75
+    },
+    {
+      "from": 10,
+      "perPerson": 70
+    }
+  ],
+  "packages": [],
+  "punchCards": [
+    {
+      "id": "card-10",
+      "name": "כרטיסיית 10 כניסות",
+      "entries": 10,
+      "free": 1
+    },
+    {
+      "id": "card-20",
+      "name": "כרטיסיית 20 כניסות",
+      "entries": 20,
+      "free": 3
+    }
+  ],
+  "deals": [
+    {
+      "id": "one-plus-one",
+      "title": "1+1 על הסבב",
+      "text": "מזמינים סבב בבוקר ביום חול ומקבלים סבב שני מתנה לאותה קבוצה.",
+      "tag": "1+1",
+      "active": false,
+      "banner": false,
+      "start": "",
+      "end": "",
+      "price": 80,
+      "min": 4,
+      "pack": false
+    },
+    {
+      "id": "fifth-free",
+      "title": "החמישי עלינו",
+      "text": "משפחות בימים ראשון עד רביעי עד 17:00: משלמים על 4, משחקים 5.",
+      "tag": "חמישי חינם",
+      "active": false,
+      "banner": false,
+      "start": "",
+      "end": "",
+      "price": 320,
+      "min": 1,
+      "pack": true
+    },
+    {
+      "id": "parents-kids",
+      "title": "הורים מגלגלים, ילדים קופצים",
+      "text": "4 ילדים ב-POPiX ו-2 מבוגרים בבאולינג.",
+      "tag": "379 ₪",
+      "active": false,
+      "banner": false,
+      "start": "",
+      "end": "",
+      "price": 379,
+      "min": 1,
+      "pack": true
+    },
+    {
+      "id": "hanukkah",
+      "title": "קמפיין חנוכה",
+      "text": "כל ימי החג, מחיר מיוחד לכל משתתף.",
+      "tag": "לזמן מוגבל",
+      "active": false,
+      "banner": false,
+      "start": "2027-12-24T00:00",
+      "end": "2028-01-02T23:59",
+      "price": 65,
+      "min": 4,
+      "pack": false
+    }
+  ]
+}
