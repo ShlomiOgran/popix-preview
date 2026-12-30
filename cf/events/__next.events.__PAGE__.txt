@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3qa1g-5u-sjwt.js"
+3:I[73804,["$2"],"ContentProvider"]
+4:I[2971,["$2"],"default"]
+5:I[99841,["$2"],"default"]
+6:I[750,["$2"],"Banner"]
+7:I[39756,["$2"],"default"]
+8:I[37457,["$2"],"default"]
+9:"/_next/static/chunks/2y5_ct3y3i3jz.js"
+a:I[56317,["$2","$9"],"default"]
+b:I[22016,["$2"],""]
+c:I[2971,["$2"],"Logo"]
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"$Sreact.suspense"
+:HL["/_next/static/chunks/37koof_loqvw2.css","style"]
+:HL["/media/room-green.webp","image"]
+:HL["/media/room-gradient.webp","image"]
+:HL["/media/room-wall.webp","image"]
+e:X
+11:X
+11:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"section first","children":[["$","h1",null,{"children":"איזה אירוע אתם מתכננים?"}],["$","div",null,{"className":"kinds","children":[["$","$Lb","/events/birthday/",{"href":"/events/birthday/","className":"kind ","children":[["$","img",null,{"src":"/media/room-green.webp","alt":""}],["$","div",null,{"children":[["$","h2",null,{"children":"יום הולדת"}],["$","p",null,{"children":"כמה תמהילים לבחירה, עם באולינג או בלי, ומוקד שמתאים לכם את החגיגה."}],["$","span",null,{"children":["לימי הולדת"," ←"]}]]}]]}],["$","$Lb","/events/private/",{"href":"/events/private/","className":"kind ","children":[["$","img",null,{"src":"/media/room-gradient.webp","alt":""}],["$","div",null,{"children":[["$","h2",null,{"children":"חברים ומשפחה"}],["$","p",null,{"children":"קבוצה שבאה לבלות יחד: משחק, באולינג, אוכל ושתייה באותו מתחם."}],["$","span",null,{"children":["לקבוצות"," ←"]}]]}]]}],["$","$Lb","/events/corporate/",{"href":"/events/corporate/","className":"kind corp-card","children":[["$","img",null,{"src":"/media/room-wall.webp","alt":""}],"$L13"]}]]}],"$L14"]}],null,"$L15"]}],"p":"$@16","v":null,"s":"$e"}}]]
+f:[["children",{"s":"events","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/37koof_loqvw2.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qa1g-5u-sjwt.js","async":true}]],["$","html",null,{"lang":"he","dir":"rtl","className":"uhaHLq_variable","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L3",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"דילוג לתוכן"}],["$","$L4",null,{}],["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","$L6",null,{}],["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","section",null,{"className":"section narrow first","children":[["$","h1",null,{"children":"האריח הזה כבוי"}],["$","p",null,{"className":"sub","children":"העמוד לא נמצא. בינתיים, אפשר לשחק."}],["$","$La",null,{}],["$","p",null,{"children":["$","$Lb",null,{"className":"btn primary","href":"/","children":"חזרה לדף הבית"}]}]]}],[]]}]]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-brand","children":[["$","$Lc",null,{}],["$","p",null,{"className":"muted","children":["נמצא בתוך ",["$","a",null,{"href":"https://citybowling.co.il/city-bowling-natanya/","target":"_blank","rel":"noreferrer","children":"City Bowling נתניה"}]]}]]}],["$","div",null,{"id":"contact","className":"footer-contact","children":[["$","h2",null,{"children":"דברו איתנו"}],["$","address",null,{"children":"גיבורי ישראל 17, מתחם AMY סנטר, קומה מינוס 1, צמוד לקולנוע"}],["$","p",null,{"className":"accessible-note","children":"המתחם מונגש לאנשים עם מוגבלות"}],["$","div",null,{"className":"actions","children":[["$","a",null,{"className":"btn primary small","href":"https://wa.me/972549871116?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%9E%D7%A9%D7%97%D7%A7%20%D7%91-POPiX%20%D7%A0%D7%AA%D7%A0%D7%99%D7%94","target":"_blank","rel":"noreferrer","children":"WhatsApp למוקד"}],["$","a",null,{"className":"btn ghost small","href":"https://waze.com/ul?q=%D7%92%D7%99%D7%91%D7%95%D7%A8%D7%99%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%2017%20%D7%A0%D7%AA%D7%A0%D7%99%D7%94&navigate=yes","target":"_blank","rel":"noreferrer","children":"ניווט ב-Waze"}],["$","a",null,{"className":"btn ghost phone-btn small","href":"tel:093859999","children":[["$","b",null,{"dir":"ltr","children":"09-3859999"}],["$","small",null,{"children":"שלוחה 1 – מוקד ההזמנות"}]]}]]}],["$","$Lb",null,{"href":"/hours/","children":"שעות פעילות"}],["$","a",null,{"href":"mailto:moked@pbowling.co.il","children":"moked@pbowling.co.il"}]]}],["$","nav",null,{"aria-label":"קישורים","children":[["$","$Lb",null,{"href":"/events/","children":"אירועים"}],["$","$Lb",null,{"href":"/#price","children":"מחירים"}],false,false,["$","$Lb",null,{"href":"/#faq","children":"שאלות נפוצות"}],["$","$Lb",null,{"href":"/booking/","children":"צרו איתנו קשר"}]]}],["$","nav",null,{"aria-label":"מידע משפטי","children":[["$","$Lb",null,{"href":"/legal/terms/","children":"תקנון"}],false,["$","$Lb",null,{"href":"/legal/cancellation/","children":"מדיניות ביטולים"}],["$","$Lb",null,{"href":"/legal/privacy/","children":"מדיניות פרטיות"}],["$","$Lb",null,{"href":"/accessibility/","children":"הצהרת נגישות"}]]}]]}],["$","div",null,{"className":"sticky-cta","children":[["$","a",null,{"className":"btn ghost","href":"tel:093859999","aria-label":"חיוג 09-3859999, שלוחה 1 – מוקד ההזמנות","children":"חיוג"}],["$","$Lb",null,{"className":"btn primary","href":"/booking/","children":"צרו איתנו קשר"}]]}]]}]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#070a1a"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"אירועים | POPiX"}],["$","meta","1",{"name":"description","content":"יום הולדת, חברים או אירוע חברה ב-POPiX נתניה."}],["$","meta","2",{"property":"og:title","content":"POPiX | חדר משחקים אינטראקטיבי"}],["$","meta","3",{"property":"og:description","content":"חדר שלם שמשחק איתכם: הרצפה והקיר מגיבים לכל צעד ולכל מגע, ומחכה לכם מגוון גדול של משחקים לכל המשפחה, מגיל 6 ומעלה. באים מ-4 משתתפים, ונהנים יחד."}],["$","meta","4",{"property":"og:locale","content":"he_IL"}],["$","meta","5",{"property":"og:image","content":"http://localhost:3000/media/share.jpg"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"POPiX | חדר משחקים אינטראקטיבי"}],"$L1c","$L1d","$L1e","$L1f"]}]}],null]}],"$L20"]}],"p":"$@21","v":null,"s":"$e"}},"u":"$@22","b":"ytu2Ev2hic-7wwaRCLOtU"}
+23:I[97367,["$2"],"OutletBoundary"]
+25:I[27201,["$2"],"IconMark"]
+13:["$","div",null,{"children":[["$","h2",null,{"children":"אירועי חברה"}],["$","p",null,{"children":"חבילה מושקעת ומותאמת אישית לכל סוג אירוע ובכל סגנון, עם אפשרות למיתוג."}],["$","span",null,{"children":["לאירועי חברה"," ←"]}]]}]
+14:["$","p",null,{"className":"sub","children":["רק רוצים לשריין את החדר? ",["$","$Lb",null,{"href":"/booking/","children":"צרו איתנו קשר"}]]}]
+15:["$","$L23",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+1c:["$","meta","9",{"name":"twitter:description","content":"חדר שלם שמשחק איתכם: הרצפה והקיר מגיבים לכל צעד ולכל מגע, ומחכה לכם מגוון גדול של משחקים לכל המשפחה, מגיל 6 ומעלה. באים מ-4 משתתפים, ונהנים יחד."}]
+1d:["$","meta","10",{"name":"twitter:image","content":"http://localhost:3000/media/share.jpg"}]
+1e:["$","link","11",{"rel":"icon","href":"/icon.png?icon.2uiwcyya_s60v.png","sizes":"512x512","type":"image/png"}]
+1f:["$","$L25","12",{}]
+20:["$","meta",null,{"name":"next-size-adjust","content":""}]
+e:300
+24:null
+22:true
+e:C
+10:"$undefined"
+d:"$undefined"
+21:"$undefined"
+16:"$undefined"
